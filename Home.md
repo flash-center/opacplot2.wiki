@@ -1,1 +1,1 @@
-Welcome to the opacplot2 wiki!
+Included in this wiki are some examples illustrating the use of opac-convert and opac-error in conjunction. In each of the examples, original non-IONMIX files were converted into the IONMIX format using opac-convert and then compared and plotted using opac-error. The commands and output plots are given.
